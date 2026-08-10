@@ -1,0 +1,5 @@
+Time=0   | Motion=0 | LightSensor=0 | TempHigh=0 | Door=0 | Light=0 | Fan=0 | Alarm=0
+Time=20  | Motion=1 | LightSensor=1 | TempHigh=0 | Door=0 | Light=1 | Fan=0 | Alarm=0
+Time=30  | Motion=1 | LightSensor=1 | TempHigh=1 | Door=0 | Light=1 | Fan=1 | Alarm=0
+Time=40  | Motion=1 | LightSensor=1 | TempHigh=1 | Door=1 | Light=1 | Fan=1 | Alarm=1
+Time=50  | Motion=0 | LightSensor=0 | TempHigh=0 | Door=0 | Light=0 | Fan=0 | Alarm=0
